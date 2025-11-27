@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System | Home</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background:#f4f6fa;
+        }
+
+        /* Header
+        header{
+            background:#1e2d58;
+            color:white;
+            padding:18px;
+            text-align:center;
+        } */
+
+        /* Navigation */
+        /* nav{
+            background:#142042;
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            padding:12px;
+        }
+        nav a{
+            text-decoration:none;
+            color:white;
+            font-weight:500;
+        }
+        nav a:hover{
+            color:#4fc3f7;
+        } */
+
+        /* Hero Section */
+        .hero{
+            background:#20376b;
+            color:white;
+            text-align:center;
+            padding:60px 20px;
+        }
+        .hero h1{font-size:2.4rem;margin:0;}
+        .hero p{margin-top:10px;font-size:1.1rem;color:#dce2f9;}
+
+        /* About Section */
+        .about{
+            background:#20376b;
+            width:90%;
+            margin:30px auto;
+            padding:25px;
+            border-radius:8px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+            text-align:center;
+        }
+        .about h2{margin:0 0 10px; color:white;}
+        .about p{color:white;line-height:1.5;}
+
+        /* Categories */
+        .categories{
+            width:90%;
+            margin:25px auto;
+            display:grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px,1fr));
+            gap:15px;
+        }
+        .box{
+            background:white;
+            padding:20px;
+            text-align:center;
+            border-radius:8px;
+            box-shadow:0 0 10px rgba(0,0,0,0.08);
+            font-weight:500;
+            color:#333;
+        }
+        .box:hover{
+            background:#1e2d58;
+            color:white;
+            transition:0.3s;
+        }
+        .btn {
+  background-color: #ffcc00;
+  color: #003366;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #ffe680;
+}
+
+        /* Footer */
+        /* footer{
+            background:#142042;
+            color:white;
+            padding:15px;
+            text-align:center;
+            margin-top:40px;
+            font-size:0.9rem;
+        } */
+
+    </style>
+</head>
+<body>
+
+    
+    {% include "layout/header.html" %}
+    {% block homeblock %}
+    
+
+    <!-- About Section -->
+    <section class="about">
+        <h2>About the System</h2>
+        <p>
+            This Library Management System helps in organizing and maintaining book records, student details, 
+            and book issuing information. It provides a structured method to manage library tasks easily and efficiently.
+        </p><br><br>
+        <a href="{% url 'about' %}" class="btn">Learn more</a> 
+    </section>
+
+    <!-- Book Categories -->
+    <section>
+        <h2 style="text-align:center;margin-bottom:15px;">Book Categories</h2>
+        <div class="categories">
+            <div class="box">Fiction</div>
+            <div class="box">Science & Technology</div>
+            <div class="box">History</div>
+            <div class="box">Biographies</div>
+            <div class="box">Academic</div>
+            <div class="box">Children Books</div>
+            <div class="box">Novels</div>
+            <div class="box">Magazines</div>
+            <div class="box">Mystery</div>
+            <div class="box">Cookbooks</div>
+            <div class="box">Self-Help</div>
+            <div class="box">Travel</div>
+            <div class="box">Art & Photography</div>
+            <div class="box">Comics & Graphic Novels</div>
+            <div class="box">Philosophy</div>
+
+        </div>
+    </section>
+    {% endblock %}
+    {% include "layout/footer.html" %}
+
+    
+
+</body>
+</html>

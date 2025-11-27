@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management | Books</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family:"Segoe UI", Arial, sans-serif;
+            background:#eef2f7;
+        }
+
+        
+
+        /* Page Title */
+        .page-title{
+            text-align:center;
+            margin:25px 0 10px;
+            font-size:1.8rem;
+            color:#142042;
+        }
+
+        /* Search Bar (Static look only) */
+        .search-box{
+            width:90%;
+            max-width:650px;
+            background:white;
+            margin:0 auto 22px;
+            padding:12px;
+            border-radius:6px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+            color:#777;
+        }
+        .search-box::before{
+            content:"🔍 Search Books (Not Functional)";
+            color:#999;
+        }
+
+        /* Table */
+        .table-container{
+            width:95%;
+            margin:0 auto 30px;
+            background:white;
+            border-radius:8px;
+            box-shadow:0 0 10px rgba(0,0,0,0.10);
+            overflow:hidden;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+        }
+        thead{
+            background:#1e2d58;
+            color:white;
+        }
+        th, td{
+            border:1px solid #d3d7e0;
+            padding:12px;
+            text-align:center;
+        }
+        tr:nth-child(even){
+            background:#f7f9fc;
+        }
+        tr:hover{
+            background:#e6eefc;
+        }
+
+        /* Footer */
+        
+
+        /* Responsive */
+        @media (max-width:750px){
+            th,td{font-size:0.8rem;padding:8px;}
+        }
+    </style>
+</head>
+<body>
+    {% include "layout/header.html" %}
+    {% block booksblock %}
+
+
+<h1 class="page-title">Books Listing</h1>
+
+<div class="search-box"></div>
+
+<div class="table-container">
+<table>
+    <thead>
+        <tr>
+            <th>SL No.</th>
+            <th>Book Title</th>
+            <th>Author</th>
+            <th>Category</th>
+            <th>Availability</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>01</td>
+            <td>The Alchemist</td>
+            <td>Paulo Coelho</td>
+            <td>Fiction</td>
+            <td>Available</td>
+        </tr>
+        <tr>
+            <td>02</td>
+            <td>A Brief History of Time</td>
+            <td>Stephen Hawking</td>
+            <td>Science</td>
+            <td>Not Available</td>
+        </tr>
+        <tr>
+            <td>03</td>
+            <td>Wings of Fire</td>
+            <td>A.P.J. Abdul Kalam</td>
+            <td>Biography</td>
+            <td>Available</td>
+        </tr>
+        <tr>
+            <td>04</td>
+            <td>Python Programming</td>
+            <td>Mark Lutz</td>
+            <td>Academic</td>
+            <td>Not Available</td>
+        </tr>
+        <tr>
+            <td>05</td>
+            <td>Harry Potter & The Goblet of Fire</td>
+            <td>J.K. Rowling</td>
+            <td>Novel</td>
+            <td>Available</td>
+        </tr>
+        <tr>
+            <td>06</td>
+            <td>Kids Story Illustrated</td>
+            <td>Unknown</td>
+            <td>Children</td>
+            <td>Available</td>
+        </tr>
+    </tbody>
+</table>
+</div>
+    {% endblock %}
+    {% include "layout/footer.html" %}
+
+
+
+</body>
+</html>

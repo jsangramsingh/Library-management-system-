@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management | About</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family:"Segoe UI",Arial,sans-serif;
+            background:#eef2f7;
+        }
+
+        
+
+        /* Navigation */
+        
+
+        /* Content */
+        .container{
+            width:900px;
+            margin:30px auto;
+            background:white;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 0 13px rgba(0,0,0,0.10);
+        }
+
+        .page-title{
+            text-align:center;
+            font-size:2rem;
+            margin-bottom:15px;
+            color:#1e2d58;
+        }
+
+        .para{
+            color:#555;
+            line-height:1.6;
+            font-size:1rem;
+            margin-top:10px;
+            width:100%;
+        }
+
+        .mission-box, .vision-box{
+            background:#f5f7fc;
+            border-left:5px solid #1e2d58;
+            padding:15px;
+            margin-top:20px;
+            border-radius:5px;
+        }
+
+        .mission-box h3, .vision-box h3{
+            margin:0;
+            color:#1e2d58;
+        }
+
+        /* Team Section */
+        .team-title{
+            margin-top:30px;
+            font-size:1.4rem;
+            text-align:center;
+            color:#1e2d58;
+        }
+
+        .team{
+            display:flex;
+            justify-content:space-between;
+            margin-top:20px;
+        }
+
+        .member{
+            width:200px;
+            background:white;
+            border-radius:8px;
+            box-shadow:0 0 10px rgba(0,0,0,0.08);
+            padding:20px;
+            text-align:center;
+        }
+
+        .circle{
+            width:70px;
+            height:70px;
+            background:#22335f;
+            color:white;
+            border-radius:50%;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            font-size:1.2rem;
+            margin:0 auto 10px;
+        }
+
+        .member h4{margin:5px 0;font-size:1.1rem;}
+        .member p{color:#666;font-size:0.9rem;margin:0;}
+
+        /* Footer */
+        
+    </style>
+</head>
+<body>
+
+{% include "layout/header.html" %}
+
+
+<div class="container">
+    <h1 class="page-title">About Us</h1>
+
+    <p class="para">
+        The Library Management System is developed to streamline the process of managing books, students, 
+        and library records in an organized digital format. This ensures simplicity, accuracy, 
+        and better monitoring of issued and returned books.
+    </p>
+
+    <p class="para">
+        Our goal is to help educational institutions and public libraries replace paper-based 
+        registers with a clean, structured, modern system.
+    </p>
+
+    <div class="mission-box">
+        <h3>🎯 Our Mission</h3>
+        <p class="para">
+            To simplify and modernize library operations by providing a well-structured digital system 
+            that is easy to access and maintain.
+        </p>
+    </div>
+
+    <div class="vision-box">
+        <h3>🚀 Our Vision</h3>
+        <p class="para">
+            To digitize library environments globally and move toward a future where knowledge is easily 
+            accessible and properly managed.
+        </p>
+    </div>
+
+    <h3 class="team-title">👥 Development Team</h3>
+
+    <div class="team">
+        <div class="member">
+            <div class="circle">J</div>
+            <h4>J. sangramsingh</h4>
+            <p>Project Lead</p>
+        </div>
+        <div class="member">
+            <div class="circle">G</div>
+            <h4>Gyanaranjan biswal</h4>
+            <p>Backend Developer</p>
+        </div>
+        <div class="member">
+            <div class="circle">A</div>
+            <h4>Amit ku. sahoo</h4>
+            <p>Frontend Developer</p>
+        </div>
+        <div class="member">
+            <div class="circle">C</div>
+            <h4>Chandan sahoo</h4>
+            <p>Content Writer</p>
+        </div>
+    </div>
+</div>
+
+{% include "layout/footer.html" %}
+</body>
+</html>

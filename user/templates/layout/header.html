@@ -1,0 +1,48 @@
+<style>
+    header {
+  background-color: #003366;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+</style>
+
+    <!-- Navigation Bar -->
+    <header>
+    <div class="logo"> 📔Library Management</div>
+    <nav>
+        {% block links %}
+        <ul>
+        <li><a href="{% url 'index' %}" class="active">Home</a></li>
+        <li><a href="{% url 'books' %}">Books</a></li>
+        <li><a href="{% url 'students' %}">Students</a></li>
+        <li><a href="{% url 'issued' %}">Issued Books</a></li>
+        <li><a href="{% url 'contact' %}">Contact</a></li>
+        {% endblock links%}
+        </ul>
+    </nav>
+    </header>

@@ -1,0 +1,117 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management | Books</title>
+
+     <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+       
+
+
+        .container{
+            width: 90%;
+            margin: 30px auto;
+        }
+
+        h2{
+            margin-bottom: 20px;
+            font-size: 22px;
+        }
+
+        .dashboard-cards{
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 20px;
+        }
+
+        .card{
+            border: 1px solid #cdd2d8;
+            border-radius: 8px;
+            padding: 25px;
+            text-align: center;
+            background: white;
+        }
+
+        .card h1{
+            font-size: 40px;
+            margin-bottom: 10px;
+            color: #2d6cdf;
+        }
+
+        .card p{
+            font-size: 18px;
+            font-weight: bold;
+            color: #444;
+        }
+
+        /* Colors for specific cards */
+        .green h1{ color: #2d9d48; }
+        .blue h1{ color: #276fbf; }
+        .orange h1{ color: #e69e2c; }
+        .red h1{ color: #c92a2a; }
+
+
+       
+        
+        /* Responsive */
+        @media (max-width:750px){
+            th,td{font-size:0.8rem;padding:8px;}
+        }
+
+    </style>
+</head>
+<body>
+    {% include "layout/header.html" %}
+    {% block booksblock %}
+
+
+
+
+<div class="container">
+    <h2>DASHBOARD</h2>
+
+    <div class="dashboard-cards">
+        <div class="card green">
+            <h1>2</h1>
+            <p>Books Listed</p>
+        </div>
+
+        <div class="card blue">
+            <h1>6</h1>
+            <p>Times Book Issued</p>
+        </div>
+        <div class="card orange">
+            <h1>3</h1>
+            <p>Times Books Returned</p>
+        </div>
+        <div class="card red">
+            <h1>6</h1>
+            <p>Registered Users</p>
+        </div>
+        <div class="card">
+            <h1>2</h1>
+            <p>Authors Listed</p>
+        </div>
+        <div class="card">
+            <h1>6</h1>
+            <p>Listed Categories</p>
+        </div>
+    </div>
+</div>
+
+    {% endblock %}
+    {% include "layout/footer.html" %}
+
+
+
+</body>
+</html> 
+
